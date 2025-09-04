@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <style>
+        .text-centre
+        {
+            text-align: center;
+        }
+        .container
+        {
+            background: black;
+                margin: auto;
+                   max-width: 30vw;
+                   display: flex;
+                   flex-direction: column
+        }
+        .button
+        {
+            padding: 20px;
+            margin: 0 3px;
+            border: 2px solid white;
+            border-radius: 9px;
+            cursor: pointer;
+        }
+        .items-center
+        {
+            align-items: center;
+        }
+        .row
+        {
+            margin: 5px 0;
+
+        }
+        .row1
+        {
+            color: brown;
+        }
+        .row input
+        {
+            font-size: 23px;
+            margin: 0;
+            padding: 10px 0;
+            border: 2px solid black;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="text-centre">welcome to calculate me</h1>
+    <div class="container  items-center">
+        <div class="row">
+            <input class="input" type="text">
+        </div>
+        <div class="row1">
+            <button class="button">c</button>
+            <button class="button">%</button>
+            <button class="button">m+</button>
+            <button class="button">m-</button>
+        <div class="row">
+            <button class="button">7</button>
+            <button class="button">8</button>
+            <button class="button">9</button>
+            <button class="button">*</button>
+        </div>
+          <div class="row">
+            <button class="button">4</button>
+            <button class="button">5</button>
+            <button class="button">6</button>
+            <button class="button">/</button>
+        </div>
+          <div class="row">
+            <button class="button">1</button>
+            <button class="button">2</button>
+            <button class="button">3</button>
+            <button class="button">+</button>
+        </div>
+          <div class="row">
+            <button class="button">0</button>
+            <button class="button">.</button>
+            <button class="button">=</button>
+            <button class="button">-</button>
+        </div>
+    </div>
+    <script src="calculate.js"></script>
+</body>
+</html>
